@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero-terminal.svg" width="760" alt="terminal: whoami → Harsh Rathore, Technical Architect @ Metafic" />
+<img src="assets/terminal.svg" width="760" alt="terminal: whoami → Harsh Rathore, Technical Architect @ Metafic" />
 
 <br><br>
 
