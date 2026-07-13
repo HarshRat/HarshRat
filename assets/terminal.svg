@@ -22,7 +22,7 @@
   <text x="30" y="218" font-size="16">
     <tspan fill="#39d353">harsh@bengaluru</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#58a6ff">~</tspan><tspan fill="#8b949e">$</tspan>
   </text>
-  <rect x="200" y="204" width="10" height="18" fill="#39d353">
+  <rect x="212" y="204" width="10" height="18" fill="#39d353">
     <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.2s" repeatCount="indefinite"/>
   </rect>
 </svg>
